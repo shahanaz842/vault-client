@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Space+Grotesk:wght@300..700&display=swap');
+
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-base-100: #FFFFFF;
+  --color-base-200: #F7F6F3;
+  --color-base-300: #EDECE8;
+  --color-base-content: #141414;
+  --color-primary: #D6D4CE;
+  --color-secondary: #6B6A65;
+  --color-secondary-content: #B0AEA8;
+  --color-accent:#9BBF00
+  
+}
+
+/* @plugin "daisyui" {
+  themes: winter --default, night --prefersdark;
+}
+
+@custom-variant dark (&:where([data-theme=night], [data-theme=night] *)); */
+
+
+h1, h2, h3, h4, h5, h6, button, li {
+  font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+
+body {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+
+
+
