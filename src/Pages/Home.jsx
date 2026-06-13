@@ -1,10 +1,10 @@
-import React from 'react';
+import VaultHero from "../Components/Home/Hero";
+
 
 const Home = () => {
     return (
-        <div>
-            <h2 className='text-6xl'>Hello Homey World</h2>
-            <p>How are you?</p>
+        <div className="">
+            <VaultHero></VaultHero>
         </div>
     );
 };
